@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+/* Motoizi brand: white is the base, purple is the accent. */
+@theme {
+  --color-accent-50: #f5f3ff;
+  --color-accent-100: #ede9fe;
+  --color-accent-500: #8b5cf6;
+  --color-accent-600: #7c3aed;
+  --color-accent-700: #6d28d9;
+  --color-accent-900: #3b1d7a;
+}
+
+body {
+  font-family: var(--font-jakarta), system-ui, sans-serif;
+  background: #ffffff;
+  color: #1f1b2e;
+}
+
+/* Visible keyboard focus everywhere */
+:focus-visible {
+  outline: 2px solid var(--color-accent-600);
+  outline-offset: 2px;
+}
