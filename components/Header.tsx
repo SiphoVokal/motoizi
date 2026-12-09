@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import Image from "next/image";
 
 const links = [
   { href: "/cars-for-sale", label: "Cars for sale" },
@@ -15,7 +16,13 @@ export default function Header() {
     <header className="sticky top-0 z-20 border-b border-gray-200 bg-white">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4">
         <Link href="/" className="text-2xl font-extrabold text-accent-700">
-          motoizi
+                  <Image
+            src="/headLogo.png"
+            alt="Motoizi Logo"
+            width={130}
+            height={60}
+            priority
+        />
         </Link>
 
         {/* Desktop menu */}

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 
 const columns = [
   {
@@ -29,7 +30,15 @@ export default function Footer() {
     <footer className="mt-16 border-t border-gray-200 bg-white">
       <div className="mx-auto grid max-w-6xl gap-8 px-4 py-10 sm:grid-cols-2 md:grid-cols-4">
         <div>
-          <p className="text-2xl font-extrabold text-accent-700">motoizi</p>
+          <Link href="/" className="text-2xl font-extrabold text-accent-700">
+            <Image
+              src="/headLogo.png"
+              alt="Motoizi Logo"
+              width={110}
+              height={60}
+              priority
+           />
+          </Link>
           <p className="mt-2 text-sm text-gray-600">
             Buy, sell and rent cars across South Africa, straight from the owner.
           </p>
